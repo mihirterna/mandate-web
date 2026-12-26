@@ -4,6 +4,8 @@
 
 **Live Demo:** [mandate-web.vercel.app](https://mandate-web.vercel.app)
 
+![Mandate scenario selection screen](./docs/preview.jpg)
+
 ## How to Play
 
 - **Swipe Left or Right:** Respond to each scenario or crisis card with a binary choice.
